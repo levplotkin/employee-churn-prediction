@@ -1,0 +1,14 @@
+- name: Full Feature Engineering
+  enable_cache: true
+  config_path: conf/zenml/pipeline-settings.yaml
+  source:
+    function: feature_engineering
+    module: pipelines
+
+  parameters:
+    source:
+      path: "data/00_raw/WA_Fn-UseC_-HR-Employee-Attrition.csv"
+    test_size: 0.1
+    drop_columns: [ "Attrition", "EmployeeCount", "EmployeeNumber", "StandardHours", "Over18" ]
+    target: "Attrition"
+    random_state: 55

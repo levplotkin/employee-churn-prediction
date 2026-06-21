@@ -1,0 +1,8 @@
+- name: Training
+  enable_cache: true
+  config_path: conf/zenml/pipeline-settings.yaml
+  source:
+    function: training
+    module: pipelines
+  parameters:
+    model_type: "rf"
